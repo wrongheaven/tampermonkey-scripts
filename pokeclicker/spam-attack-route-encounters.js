@@ -9,15 +9,7 @@
 // @grant        none
 // ==/UserScript==
 
-/* eslint-disable no-undef */
-
 "use strict";
-
-/** @returns {boolean} */
-function isInRouteBattle() {
-	const routeBattleContainer = document.getElementById("routeBattleContainer");
-	return routeBattleContainer && routeBattleContainer.children.length > 0;
-}
 
 /** @param {InputEvent} e */
 function onCheckboxChange(e) {
@@ -26,6 +18,7 @@ function onCheckboxChange(e) {
 		return;
 	}
 
+	/* eslint-disable no-undef */
 	window.spamClickInterval = setInterval(() => {
 		switch (App.game.gameState) {
 			case GameConstants.GameState.fighting:
@@ -38,6 +31,7 @@ function onCheckboxChange(e) {
 				return;
 		}
 	});
+	/* eslint-enable no-undef */
 }
 
 function main() {
