@@ -27,6 +27,8 @@ function onCheckboxChange(e) {
 				return GymBattle.clickAttack();
 			case GameConstants.GameState.dungeon:
 				return DungeonBattle.clickAttack();
+			case GameConstants.GameState.temporaryBattle:
+				return TemporaryBattleBattle.clickAttack();
 			default:
 				return;
 		}
